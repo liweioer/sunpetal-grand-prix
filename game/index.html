@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpetal Grand Prix — Kart Racer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #123524; height: 100%; overflow: hidden;
+    font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; }
+  #wrap { display: flex; align-items: center; justify-content: center; height: 100vh;
+    background: radial-gradient(120% 120% at 50% 0%, #1d5c3a 0%, #123524 55%, #0a2417 100%); }
+  canvas { width: min(100vw, calc(100vh * 1.4222)); height: auto; aspect-ratio: 1152 / 810;
+    border-radius: 10px; box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 3px rgba(255,255,255,.08);
+    background: #79c25f; cursor: pointer; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1152" height="810"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
